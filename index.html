@@ -1,229 +1,266 @@
-<!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Pataraporn's Portfolio</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		<style>
-			/* Custom Professional Overrides */
-			#main > .inner > header.hero {
-				text-align: center;
-				padding: 4em 0 2em 0;
-				border-bottom: none;
-			}
-			#main > .inner > header.hero h1 {
-				font-size: 3.5em;
-				font-weight: 900;
-				margin-bottom: 0.25em;
-				letter-spacing: 0.05em;
-				color: #2c3e50;
-			}
-			#main > .inner > header.hero .subtitle {
-				font-size: 1.25em;
-				color: #585858;
-				margin-bottom: 2em;
-				text-transform: uppercase;
-				letter-spacing: 0.1em;
-			}
-			.contact-buttons {
-				display: flex;
-				justify-content: center;
-				gap: 15px;
-				list-style: none;
-				padding: 0;
-			}
-			.contact-buttons li a.button {
-				min-width: 140px;
-			}
-			
-			/* Skills Grid */
-			.about-grid {
-				display: grid;
-				grid-template-columns: 1.5fr 1fr;
-				gap: 3em;
-				margin-top: 3em;
-			}
-			@media screen and (max-width: 980px) {
-				.about-grid {
-					grid-template-columns: 1fr;
-				}
-			}
-			.skill-category {
-				background: #f4f7f6;
-				padding: 1.5em;
-				border-radius: 8px;
-				margin-bottom: 1.5em;
-				border-left: 5px solid #2c3e50;
-			}
-			.skill-category h3 {
-				margin-bottom: 0.75em;
-				font-size: 1.1em;
-				color: #2c3e50;
-			}
-			.skill-category ul {
-				margin: 0;
-				padding-left: 1.2em;
-			}
-			.skill-category li {
-				margin-bottom: 0.3em;
-			}
-		</style>
-	</head>
-	<body class="is-preload">
-		<!-- Wrapper -->
-			<div id="wrapper">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pataraporn Saowapark portfolio</title>
+<meta name="claude:search" content="Personal project portfolio for data, automation and systems work. Visitors read a short profile, work history, skills and project case studies with screenshots, each laid out as problem, approach and result. Formal white and rose pink page with serif headings a gallery of project screenshots and project case studies with a pipeline diagram.">
+<meta name="description" content="Pataraporn Saowapark: project portfolio of data pipelines, automation, web apps and dashboards built with Python, SQL, Streamlit and Power BI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150b10);--ink:light-dark(#1f1418,#f5e9ee);--mute:light-dark(#6b5a61,#c2a9b3);--rose:light-dark(#a8325e,#f29cbf);--tint:light-dark(#fbeef3,#241319);--rule:light-dark(#ecd6df,#3d2430);--card:light-dark(#ffffff,#1e1015)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--rose)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;line-height:1.1;margin:0;font-weight:700}
+h1{font-size:clamp(36px,5.5vw,56px)}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:28px}
+h3{font-size:22px}
+p{margin:0 0 1em}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.tint{background:var(--tint)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Libre Caslon Text",Georgia,serif;font-size:18px}
+nav .links{display:flex;gap:4px;flex-wrap:wrap}
+nav .links a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px}
+nav .links a:hover{background:var(--tint)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.role{font-size:20px;color:var(--rose);font-weight:500;margin:14px 0 20px}
+.lead{font-size:18px;max-width:34em}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:8px;border:1.5px solid var(--rose);color:var(--rose);text-decoration:none;font-weight:600;font-size:15px}
+.btn.solid{background:var(--rose);color:light-dark(#fff,#150b10)}
+.mail{font-size:14px;color:var(--mute);margin-top:12px}
+.diagram{background:var(--tint);border-radius:12px;padding:clamp(12px,2vw,20px)}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--tint);padding:clamp(12px,2vw,22px);border-radius:16px}
+.gallery a{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--rule);background:#fff;box-shadow:0 6px 18px rgba(120,30,70,.12);transition:transform .2s}
+.gallery a:hover{transform:translateY(-3px)}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top}
+@media(prefers-reduced-motion:reduce){.gallery a{transition:none}}
+.diagram svg{width:100%;height:auto;display:block}
+.diagram text{font-family:Inter,sans-serif}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.figs div{padding:20px 20px 8px 0;border-right:1px solid var(--rule);margin-right:20px}
+.figs div:last-child{border:0}
+.figs strong{display:block;font-family:"Libre Caslon Text",Georgia,serif;font-size:clamp(30px,4vw,44px);color:var(--rose);line-height:1.1}
+.figs span{color:var(--mute);font-size:15px}
+.cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.job{padding:0 0 24px 22px;border-left:2px solid var(--rule);position:relative}
+.job::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--rose)}
+.job .meta{color:var(--mute);font-size:15px;margin:4px 0 10px}
+.job ul{margin:0;padding-left:1.1em}
+.job li{margin-bottom:6px}
+.skills h3{font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:var(--mute);margin:22px 0 10px}
+.skills h3:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:5px 12px;font-size:14px}
+.edu{margin-top:36px;padding-top:24px;border-top:1px solid var(--rule)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);align-items:start;padding-block:40px;border-top:1px solid var(--rule)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj:nth-of-type(even) .shot{order:2}
+.shot{border-radius:12px;overflow:hidden;border:1px solid var(--rule);background:var(--card)}
+.shot img{width:100%;height:auto}
+.num{color:var(--rose);font-weight:600;font-size:15px;margin:0 0 6px}
+.stack{color:var(--rose);font-size:14px;font-weight:500;margin:8px 0 18px}
+dl{margin:0 0 16px;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px 16px}
+dt{font-weight:600}
+dd{margin:0}
+.plinks{display:flex;gap:10px;flex-wrap:wrap}
+footer{background:#a8325e;color:#fff}
+footer h2{color:#fff;margin-bottom:12px}
+footer a{color:#fff}
+footer .btn{border-color:#fff;color:#fff}
+footer .btn.solid{background:#fff;color:#a8325e}
+footer small{display:block;margin-top:40px;opacity:.8;font-size:13px}
+@media(max-width:860px){.hero .wrap,.cols,.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-of-type(even) .shot{order:0}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(2){border:0}}
+@media(max-width:480px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:8px}nav .links a{padding:10px 8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
 
-				<!-- Header -->
-					<header id="header">
-						<div class="inner">
+<nav><div class="wrap">
+  <b>Pataraporn Saowapark</b>
+  <div class="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</div></nav>
 
-							<!-- Logo -->
-								<a href="index.html" class="logo">
-									<span class="symbol"><img src="images/logo.svg" alt="" /></span><span class="title">Portfolio</span>
-								</a>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Pataraporn Saowapark</h1>
+    <p class="role">Project portfolio &middot; data, automation and systems</p>
+    <p class="lead">I design and build systems that turn manual, messy work into reliable, automated tools: data pipelines, reporting automation, web apps and dashboards. An actuarial science graduate, I like problems where getting the numbers right matters.</p>
+    <div class="btns">
+      <a class="btn solid" href="#projects">See projects</a>
+      <a class="btn" href="https://www.linkedin.com/in/pataraporn-saowapark-b95248409">LinkedIn</a>
+      <a class="btn" href="https://github.com/patasao">GitHub</a>
+    </div>
+  </div>
+  <div class="gallery" aria-label="Screenshots of four projects">
+    <a href="#p-stock"><img src="images/ps-stock-analysis.png" alt="Stock price analysis app"></a>
+    <a href="#p-booking"><img src="images/Booking%20Source%20Analysis.png" alt="Hotel booking source dashboard"></a>
+    <a href="#p-review"><img src="images/International%20Hotel%20Booking%20Analysis.png" alt="Hotel guest review dashboard"></a>
+    <a href="#p-lotto"><img src="images/lotto-historical-stat.png" alt="Thai lottery statistics app"></a>
+  </div>
+</div></header>
 
-						</div>
-					</header>
+<section class="band" style="padding-top:0"><div class="wrap figs">
+  <div><strong>30</strong><span>international hotels in my pipelines</span></div>
+  <div><strong>~5 → ~2 hrs</strong><span>daily reporting, now fully automated</span></div>
+  <div><strong>100%</strong><span>reconciled across sources before exec reviews</span></div>
+  <div><strong>First Class</strong><span>Honours, BSc Actuarial Science</span></div>
+</div></section>
 
-			
+<section class="band" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div id="pj"></div>
+</div></section>
 
-				<!-- Main -->
-				<div id="main">
-					<div class="inner">
-						<header class="hero">
-							<h1>PATARAPORN SAOWAPARK</h1>
-							<p class="subtitle">Data & Analytics Engineer | B.S. Actuarial Science</p>
-							<ul class="contact-buttons">
-								<li><a href="mailto:namfon.pata@gmail.com" class="button small">Email</a></li>
-								<li><a href="https://github.com/patasao" class="button small">GitHub</a></li>
-								<li><a href="https://www.linkedin.com/in/pataraporn-saowapark-b95248409" class="button small">LinkedIn</a></li>
-							</ul>
-						</header>
+<section class="band tint" id="experience"><div class="wrap cols">
+  <div>
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>Data Reporting Specialist</h3>
+      <p class="meta">Compass Hospitality · Jan 2024 – present</p>
+      <ul>
+        <li>Built Python and SQL ETL pipelines across 30 hotels on Guestline and Mews PMS.</li>
+        <li>Migrated Selenium scraping to event-driven REST API pipelines on GitHub Actions with retries, safety checks, MSAL (Azure AD) auth and Microsoft Graph API distribution.</li>
+        <li>Added pytest suites, PyArrow/Parquet schemas and automated cross-source reconciliation.</li>
+        <li>Replaced legacy Excel reports with a Streamlit app for General Managers: pickup, budget variance, market segments, cancellations and month-end forecasts (Occupancy, ADR, RevPAR).</li>
+        <li>Wrote architecture guides, data flow diagrams and monthly change summaries.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>AI Prompt Specialist (part-time)</h3>
+      <p class="meta">Rawpixel · Sep – Dec 2023</p>
+      <ul><li>Designed structured prompt workflows and quality criteria for production content.</li></ul>
+    </div>
+    <div class="job" style="padding-bottom:0">
+      <h3>Product Development Intern</h3>
+      <p class="meta">Krungthai Panich Insurance · Jun – Aug 2023</p>
+      <ul><li>Ran multi-channel surveys and built statistical models for an SME insurance product, presented to the Managing Director.</li></ul>
+    </div>
+  </div>
+  <div class="skills" id="skills">
+    <h2>Skills</h2>
+    <div id="sk"></div>
+    <div class="edu">
+      <h3 style="font-family:'Libre Caslon Text',Georgia,serif;font-size:22px;color:var(--ink)">Education</h3>
+      <p style="margin-top:8px"><strong>BSc Actuarial Science</strong>, Mahidol University, 2018 – 2022<br>First Class Honours · GPA 3.50</p>
+      <p>Data Engineering for Beginners (SQL, Python, Spark), Udemy</p>
+      <p style="margin:0">Thai (native) · English (advanced)</p>
+    </div>
+  </div>
+</div></section>
 
-						<div class="about-grid">
-							<div class="profile-column">
-								<section id="profile-summary">
-									<h2>Profile Summary</h2>
-									<p>
-										Highly motivated professional with a background in <strong>Actuarial Science</strong> and extensive experience leveraging 
-										<strong>Python (Pandas, Selenium)</strong> and <strong>SQL</strong> for end-to-end data automation. 
-										Specializing in building robust <strong>ETL pipelines</strong> and architecting standardized data models within 
-										<strong>SharePoint</strong> and cloud environments. Passionate about applying mathematical and statistical principles 
-										to ensure data integrity while transitioning into <strong>Analytics Engineering</strong> to scale predictive analytics and 
-										strategic business communication.
-									</p>
-								</section>
-								
-								<section class="languages">
-									<h2>Languages</h2>
-									<p>Thai (Native) | English (Advanced)</p>
-								</section>
-							</div>
 
-							<div class="skills-column">
-								<h2>Technical Skills</h2>
-								
-								<div class="skill-category">
-									<h3>Data Engineering</h3>
-									<ul>
-										<li>ETL Pipeline Development</li>
-										<li>Python (Pandas, Numpy, Selenium)</li>
-										<li>Databricks & Supabase</li>
-										<li>SQL (PostgreSQL)</li>
-									</ul>
-								</div>
 
-								<div class="skill-category">
-									<h3>Automation & APIs</h3>
-									<ul>
-										<li>Microsoft Graph API</li>
-										<li>Microsoft Excel (VBA & Power Query)</li>
-										<li>Git Version Control</li>
-									</ul>
-								</div>
+<footer class="band" id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p style="max-width:34em">Interested in a project or want to talk about a role? Email or LinkedIn is the quickest way to reach me.</p>
+  <div class="btns">
+    <a class="btn solid" href="mailto:namfon.pata@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/pataraporn-saowapark-b95248409">LinkedIn</a>
+    <a class="btn" href="https://github.com/patasao">GitHub</a>
+  </div>
+  <p class="mail" style="color:#fff;opacity:.85">namfon.pata@gmail.com</p>
+  <small>© Pataraporn Saowapark</small>
+</div></footer>
 
-								<div class="skill-category">
-									<h3>Analytics & AI</h3>
-									<ul>
-										<li>Power BI (Advanced Modeling)</li>
-										<li>Streamlit Web Apps</li>
-										<li>LLM Prompt Engineering</li>
-									</ul>
-								</div>
-							</div>
-						</div>
+<template id="etl-svg"><div class="diagram" role="img" aria-label="Pipeline: portal PMS and cloud PMS feed a Python ETL, which delivers to SharePoint, Excel dashboards and email through Microsoft Graph"><svg viewBox="0 0 560 330" role="img">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--rose)"/></marker>
+      </defs>
+      <g font-size="13" fill="var(--ink)">
+        <text x="75" y="30" text-anchor="middle" fill="var(--mute)" font-size="12">Sources</text>
+        <rect x="10" y="60" width="130" height="72" rx="10" fill="var(--card)" stroke="var(--rule)"/>
+        <text x="75" y="90" text-anchor="middle" font-weight="600">Portal PMS</text>
+        <text x="75" y="110" text-anchor="middle" fill="var(--mute)" font-size="12">Selenium + 2FA</text>
+        <rect x="10" y="178" width="130" height="72" rx="10" fill="var(--card)" stroke="var(--rule)"/>
+        <text x="75" y="208" text-anchor="middle" font-weight="600">Cloud PMS</text>
+        <text x="75" y="228" text-anchor="middle" fill="var(--mute)" font-size="12">Excel exports</text>
 
-						<h2 style="margin-top: 3em; margin-bottom: 1em;">Technical Projects</h2>
-								<section class="tiles">
-									<article class="style1">
-										<span class="image"><img src="images/ps-stock-analysis.png" alt="" /></span>
-										<a href="https://github.com/patasao/stock-analysis.git">
-											<h2>Stock Price Analysis Web app</h2>
-											<div class="content"><p>Web App (Python, Streamlit)</p></div>
-										</a>
-									</article>
+        <rect x="200" y="40" width="160" height="230" rx="14" fill="var(--rose)"/>
+        <text x="280" y="74" text-anchor="middle" fill="#fff" font-weight="600" font-size="15">Python ETL</text>
+        <g fill="#fff" font-size="12.5">
+          <rect x="218" y="90" width="124" height="30" rx="6" fill="#ffffff26"/><text x="280" y="110" text-anchor="middle">Extract</text>
+          <rect x="218" y="128" width="124" height="30" rx="6" fill="#ffffff26"/><text x="280" y="148" text-anchor="middle">Pandas normalize</text>
+          <rect x="218" y="166" width="124" height="30" rx="6" fill="#ffffff26"/><text x="280" y="186" text-anchor="middle">Concurrent sites</text>
+          <text x="280" y="226" text-anchor="middle" opacity=".9">step retries</text>
+          <text x="280" y="246" text-anchor="middle" opacity=".9">run summary · logs</text>
+        </g>
 
-									<article class="style2">
-										<span class="image"><img src="images/daily-report.png" alt="" /></span>
-										<a href="https://github.com/patasao/daily_report.git">
-											<h2>ETL Daily Report Automation</h2>
-											<div class="content"><p>Python (Selenium, Pandas, Graph API)</p></div>
-										</a>
-									</article>
+        <text x="485" y="30" text-anchor="middle" fill="var(--mute)" font-size="12">Microsoft Graph</text>
+        <rect x="420" y="44" width="130" height="58" rx="10" fill="var(--card)" stroke="var(--rule)"/>
+        <text x="485" y="78" text-anchor="middle" font-weight="600">SharePoint</text>
+        <rect x="420" y="126" width="130" height="58" rx="10" fill="var(--card)" stroke="var(--rule)"/>
+        <text x="485" y="160" text-anchor="middle" font-weight="600">Excel dashboards</text>
+        <rect x="420" y="208" width="130" height="58" rx="10" fill="var(--card)" stroke="var(--rule)"/>
+        <text x="485" y="242" text-anchor="middle" font-weight="600">Email summary</text>
 
-									<article class="style3">
-										<span class="image"><img src="images/Booking Source Analysis.png" alt="" /></span>
-										<a href="https://www.notion.so/testpagepata/Booking-Source-2e905d33b75c80e0adb2fbea48c30136?source=copy_link">
-											<h2>Data Analysis on Hotel's Booking Source</h2>
-											<div class="content"><p>Power BI</p></div>
-										</a>
-									</article>
+        <g stroke="var(--rose)" stroke-width="2" fill="none" marker-end="url(#ar)">
+          <path d="M140 96C172 96 172 120 198 120"/>
+          <path d="M140 214C172 214 172 190 198 190"/>
+          <path d="M360 110C390 110 392 73 418 73"/>
+          <path d="M360 155H418"/>
+          <path d="M360 200C390 200 392 237 418 237"/>
+        </g>
 
-									<article class="style4">
-										<span class="image"><img src="images/International Hotel Booking Analysis.png" alt="" /></span>
-										<a href="https://www.notion.so/testpagepata/International-Hotel-Booking-Analytics-28705d33b75c80b4a78af820f8644d38?source=copy_link">
-											<h2>Data Analysis on Hotel's Reviews</h2>
-											<div class="content"><p>SQL, Power BI</p></div>
-										</a>
-									</article>
+                <text x="280" y="310" text-anchor="middle" fill="var(--mute)" font-size="13">one command runs every site's daily report</text>
+      </g>
+    </svg></div></template>
+<script>
+{
+const skills=[
+  ['Data engineering',['Python','Pandas','NumPy','PyArrow / Parquet','SQL (PostgreSQL)','ETL / ELT','REST APIs','Databricks','Supabase','Spark (foundational)']],
+  ['Automation and quality',['GitHub Actions','Microsoft Graph API','MSAL (Azure AD)','SharePoint','pytest','Data reconciliation','Git','Power Automate','Task Scheduler','Selenium','Excel VBA']],
+  ['Analytics and BI',['Power BI (DAX, modeling)','Streamlit','Power Query','Power Pivot','Occupancy · ADR · RevPAR']],
+  ['AI',['Claude','Codex','Gemini','Prompt engineering']]
+];
+document.getElementById('sk').innerHTML=skills.map(([h,l])=>`<h3>${h}</h3><div class="chips">${l.map(x=>`<span>${x}</span>`).join('')}</div>`).join('');
 
-									<article class="style5">
-										<span class="image"><img src="images\lotto-historical-stat.png" alt="" /></span>
-										<a href="https://ps-thai-lotto-stat.streamlit.app/">
-											<h2>Thai Lottery Historical Statistics</h2>
-											<div class="content"><p>Python, API, Streamlit</p></div>
-										</a>
-									</article>
-
-								</section>
-					</div>
-				</div>
-
-				<!-- Footer -->
-					<footer id="footer">
-						<div class="inner">
-							<ul class="copyright">
-								<li>&copy; Pataraporn Saowapark. All rights reserved</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-							</ul>
-						</div>
-					</footer>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-
+const projects=[
+  {id:'p-etl',svg:1,t:'ETL Daily Report Automation',img:'images/daily-report.png',alt:'Architecture of the daily report automation pipeline',s:'Python · Selenium · Pandas · NumPy · MSAL · Microsoft Graph API · SharePoint · Excel',
+   p:'Every day, operations reports for hotels on two different property management systems (a legacy web portal and a cloud PMS) had to be downloaded, cleaned, loaded into Excel dashboards and emailed by hand.',
+   a:'A Python pipeline with one connector per system: Selenium extraction for the portal PMS, with retries and two-factor (TOTP) login, and processing of exported Excel files for the cloud PMS. Pandas and NumPy normalize revenue, rooms, availability and end-of-day data. Sites are processed concurrently with step-aware retries and a run summary, then files go to SharePoint, Excel dashboards are refreshed and summaries are emailed through Microsoft Graph, with process cleanup and timestamped logs for scheduled Windows runs.',
+   r:'One command produces and delivers the daily report for every site. The public repo runs on synthetic demo data, so the design can be shown without any private data.',
+   l:[['View code','https://github.com/patasao/daily_report']]},
+  {id:'p-stock',t:'Stock Price Analysis App',img:'images/ps-stock-analysis.png',alt:'Stock price analysis Streamlit app showing trend and support and resistance',s:'Python · yfinance · Pandas · Streamlit · Gemini · Codex · Claude',
+   p:'Analyze historical stock data and turn it into useful information and parameters for planning trading strategies.',
+   a:'Ingests historical ticker data with yfinance and analyzes it in Python, then presents trend direction, trendlines and support and resistance levels in an interactive Streamlit dashboard. Built with help from Gemini, Codex and Claude.',
+   r:'A live web app that gives the key levels and signals for any ticker in one view, ready for planning a trade.',
+   l:[['Open live app','https://ps-stock-analysis.streamlit.app/'],['View code','https://github.com/patasao/stock-analysis']]},
+  {id:'p-booking',t:'Hotel Booking Source Analytics',img:'images/Booking%20Source%20Analysis.png',alt:'Power BI dashboard of hotel booking sources',s:'SQL · Power BI (DAX, data modeling)',
+   p:'Find which booking channels bring the most profitable business across several properties.',
+   a:'Modeled multi-property reservation data in SQL and built a Power BI dashboard on booking-source profitability and channel performance.',
+   r:'A dashboard that lets a revenue team compare channels at a glance.',
+   l:[['Read write-up','https://www.notion.so/testpagepata/Booking-Source-2e905d33b75c80e0adb2fbea48c30136?source=copy_link']]},
+  {id:'p-review',t:'Hotel Guest Review Analytics',img:'images/International%20Hotel%20Booking%20Analysis.png',alt:'Power BI dashboard of international hotel reviews',s:'SQL · Power BI',
+   p:'Understand what guests say about international hotels and how it relates to their bookings.',
+   a:'Cleaned and modeled booking, hotel, user and review data in SQL, then built Power BI views of guest sentiment.',
+   r:'A dashboard that surfaces review themes and sentiment by hotel.',
+   l:[['Read write-up','https://www.notion.so/testpagepata/International-Hotel-Booking-Analytics-28705d33b75c80b4a78af820f8644d38?source=copy_link']]},
+  {id:'p-lotto',t:'Thai Lottery Historical Statistics',img:'images/lotto-historical-stat.png',alt:'Thai lottery statistics Streamlit app',s:'Python · API · Streamlit',
+   p:'Thai lottery results are published draw by draw, so patterns over many years are hard to see.',
+   a:'Pulls the historical published results through an API with Python and analyzes how often each number has won, shown in a Streamlit app.',
+   r:'A live app that shows patterns in past draws and the observed probability of specific numbers winning a prize.',
+   l:[['Open live app','https://ps-thai-lotto-stat.streamlit.app/']]}
+];
+const etl=document.getElementById('etl-svg').innerHTML;
+document.getElementById('pj').innerHTML=projects.map((x,i)=>`<article class="proj" id="${x.id}">
+  ${x.svg?etl:`<div class="shot"><img src="${x.img}" alt="${x.alt}" loading="lazy"></div>`}
+  <div><p class="num">Project ${i+1}</p><h3>${x.t}</h3><p class="stack">${x.s}</p>
+  <dl><dt>Problem</dt><dd>${x.p}</dd><dt>Approach</dt><dd>${x.a}</dd><dt>Result</dt><dd>${x.r}</dd></dl>
+  <div class="plinks">${x.l.map(([n,u])=>`<a class="btn" href="${u}">${n}</a>`).join('')}</div></div>
+</article>`).join('');
+}
+</script>
+</body>
 </html>

@@ -1,29 +1,18 @@
-# Pataraporn Saowapark | Portfolio
+# Pataraporn Saowapark | Project Portfolio
 
-Welcome to my professional portfolio! I am a **Data & Analytics Engineer** with a background in **Actuarial Science**, specializing in end-to-end data automation, ETL pipelines, and predictive analytics.
+Live site: https://patasao.github.io/PSportfolio/
 
-## 🚀 About Me
-Highly motivated professional leveraging **Python (Pandas, Selenium)** and **SQL** to build robust data solutions. I am passionate about applying mathematical and statistical principles to ensure data integrity and scaling strategic business communication through analytics engineering.
+A showcase of my data, automation and systems projects. I hold a First Class Honours BSc in Actuarial Science (Mahidol University) and work as a Data Reporting Specialist at Compass Hospitality, building Python and SQL pipelines for 30 international hotels.
 
-## 🛠️ Technical Skills
-- **Data Engineering:** ETL Pipeline Development, Python (Pandas, Numpy, Selenium), Databricks, Supabase, PostgreSQL.
-- **Automation & APIs:** Microsoft Graph API, Excel (VBA & Power Query), Git Version Control.
-- **Analytics & AI:** Power BI (Advanced Modeling), Streamlit Web Apps, LLM Prompt Engineering.
+## Projects
+1. **ETL Daily Report Automation** ([code](https://github.com/patasao/daily_report)): Python pipeline with connectors for a portal PMS (Selenium with 2FA) and a cloud PMS (Excel exports), Pandas normalization, concurrent per-site runs with retries, and delivery to SharePoint, Excel dashboards and email through Microsoft Graph.
+2. **Stock Price Analysis App** ([live](https://ps-stock-analysis.streamlit.app/), [code](https://github.com/patasao/stock-analysis)): analyzes historical stock data with yfinance and shows trend and support/resistance levels for planning trading strategies. Built with help from Gemini, Codex and Claude.
+3. **Hotel Booking Source Analytics** (SQL, Power BI): booking-source profitability and channel performance across properties.
+4. **Hotel Guest Review Analytics** (SQL, Power BI): guest sentiment from booking, hotel, user and review data. Datasets and .pbix files are in `Dataset/` and `Power BI/`.
+5. **Thai Lottery Historical Statistics** ([live](https://ps-thai-lotto-stat.streamlit.app/)): analyzes published Thai lottery results to show patterns and how often specific numbers have won.
 
-## 📂 Featured Projects
-- **Stock Price Analysis Web App:** A Streamlit-based tool for financial data visualization.
-- **ETL Daily Report Automation:** End-to-end automation using Python and Graph API.
-- **Hotel Booking Analysis:** In-depth data analysis and visualization using Power BI and SQL.
-
----
-
-## 🎨 Theme & Credits
-This portfolio is built using the **Phantom** template by [HTML5 UP](https://html5up.net).
-
-### Credits:
-- **Icons:** [Font Awesome](https://fontawesome.com)
-- **Scripting:** [jQuery](https://jquery.com)
-- **Images:** Project-specific screenshots and [Unsplash](https://unsplash.com) placeholders.
+## Skills
+Python (Pandas, NumPy, PyArrow), SQL (PostgreSQL), ETL, REST APIs, Databricks, Supabase, GitHub Actions, Microsoft Graph API, MSAL, SharePoint, pytest, Git, Selenium, Excel VBA, Power BI (DAX), Streamlit, Power Query, LLMs (Claude, Codex, Gemini).
 
 ---
 *© Pataraporn Saowapark. All rights reserved.*
